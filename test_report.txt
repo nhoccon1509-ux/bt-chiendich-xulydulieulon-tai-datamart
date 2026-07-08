@@ -1,0 +1,10 @@
+
+440
+=== Kịch bản 1: Mảng chuẩn ===
+Doanh thu: 440
+
+=== Kịch bản 2: Mảng rỗng ===
+Doanh thu: 0
+
+=== Kịch bản 3: Dữ liệu dị thường ===
+Doanh thu: -45
